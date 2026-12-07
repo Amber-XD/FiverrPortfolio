@@ -1,6 +1,6 @@
-// Update your Fiverr gig/profile URL here before deploying
+// Fiverr and GitHub profile links
 export const PROFILE_LINKS = {
-    fiverr: 'https://www.fiverr.com/', // Replace with your Fiverr profile or gig URL
+    fiverr: 'https://www.fiverr.com/amber_xd',
     github: 'https://github.com/Amber-XD',
 };
 
